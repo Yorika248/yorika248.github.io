@@ -4,20 +4,51 @@
         <title>Yorika's Art Portfolio</title>
         <style>
             body {
-                background-color: pink;
+                background-color: rgb(233, 209, 213);
                 font-family: 'Courier New', Courier, monospace;
             }
-            #artworks{
-                display: flex;
-                flex-wrap: wrap;
+            p{
+                background-color: beige;
+                margin: auto;
+                padding: 30px;
+                text-align: center;
+            }
+            .artworks{
+                text-align: center;
+                
+            }
+            div > button{
+                margin:15px;
+                padding:5px;
+                background-color: rgb(255, 255, 255);
+                border-radius: 20px;
+                border-width: 6px;
+                border-color: rgb(153, 153, 132);
+                border-style: solid;
+                box-shadow: none;
+            }
+            button > img{
+                border-radius: 10px;
+            }
+            .show{
+                display: block;
+            }
+            div > p{
+                display: block;
+            }
+            .imagess{
+                cursor: pointer;
             }
         </style>
     </head>
     <body>
         <p>In this website, I will post progress of my artworks!</p>
-        <div id="artworks">
+        <div class="artworks">
+            <button class="imagess">
+                <img src="./Images/Scholastic (1).webp" width="200px" id="Scol">
+            </button>
             <button>
-                <img src="./Images/Scholastic (1).webp" width="400px">
+                <img src="./Images/APScholastic (1).webp" width="379px">
             </button>
             
         </div>
