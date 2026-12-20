@@ -15,42 +15,34 @@
             }
             .artworks{
                 text-align: center;
-                
+                display: flex;
+                flex-wrap: wrap;
             }
-            div > button{
+            img {
                 margin:15px;
-                padding:5px;
+                padding:1px;
                 background-color: rgb(255, 255, 255);
-                border-radius: 20px;
-                border-width: 6px;
+                border-width: 1px;
                 border-color: rgb(153, 153, 132);
                 border-style: solid;
                 box-shadow: none;
             }
-            button > img{
-                border-radius: 10px;
-            }
-            .show{
-                display: block;
-            }
-            div > p{
-                display: block;
-            }
-            .imagess{
-                cursor: pointer;
-            }
+
         </style>
     </head>
     <body>
         <p>In this website, I will post progress of my artworks!</p>
         <div class="artworks">
-            <button class="imagess">
-                <img src="./Images/Scholastic (1).webp" width="200px" id="Scol">
-            </button>
-            <button>
-                <img src="./Images/APScholastic (1).webp" width="379px">
-            </button>
-            
+            <div>
+                <a href="apschol.html" >
+                    <img src="./Images/Scholastic (1).webp" width="200px" id="Scol">
+                </a>
+            </div>
+            <div>
+                <a>
+                    <img src="./Images/APScholastic (1).webp" width="379px">
+                </a>
+            </div>
         </div>
 
     </body>
