@@ -2,42 +2,91 @@
 <html>
     <head>
         <title>Yorika's Art Portfolio</title>
+        
         <style>
+            
             body {
                 background-color: rgb(233, 209, 213);
-                font-family: 'Courier New', Courier, monospace;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
             }
-            p{
+            body > p{
                 background-color: beige;
-                margin: auto;
-                padding: 30px;
+                padding: 10px;
                 text-align: center;
             }
+
             .artworks{
                 text-align: center;
                 display: flex;
                 flex-wrap: wrap;
             }
-            img {
+            button {
                 margin:15px;
-                padding:1px;
                 background-color: rgb(255, 255, 255);
                 border-width: 1px;
                 border-color: rgb(153, 153, 132);
                 border-style: solid;
                 box-shadow: none;
+                display: inline-block;
+                
             }
+            button:hover{
+                transform: translateY(3px);
+                
+            }
+            
+            img{
+                margin: 10px;
+            }
+            div>div>div{
+                background-color: beige;
+                border: solid;
+                border-width: 1px;
+            }
+            dialog > div > div > p{
+                margin: auto;
+                padding: 10px;
+                text-align: left;
+                border-width: 1px;
+            }
+            #close{
+                padding: 10px;
+                font-size: 15px;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                border-radius: 20px;
+            }
+            
 
         </style>
     </head>
     <body>
+        <div id="banner" style="text-align: center;">
+            <img src="./Images/banner.png" style="width: 95vw;">
+        </div>
         <p>In this website, I will post progress of my artworks!</p>
         <div class="artworks">
             <div>
-                <a href="apschol.html" >
+                <button command="show-modal" commandfor="picture1" id="art">
                     <img src="./Images/Scholastic (1).webp" width="200px" id="Scol">
-                </a>
-            </div>
+                </button>
+                <dialog id="picture1">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Scholastic (1).webp" width="400px" id="Scol">
+                        </div>
+                        <div>
+                            <h2>It's showing all over your face</h2>
+                            <p>
+                                <b>Creation Date:</b> November 28,2026 ~ December 02, 2026<br><br>
+                                <b>Materials: </b> Colored Pencil, Alcohol Marker, Acrylic Paint Marker<br><br>
+                                <b>Notes: </b><br>
+                                Submitted to Scholastic Art and Writing Awards Drawing Category<br>(Regional Results at the end of January)<br><br>
+                                The concept of this artwork was to reflect how external influences become integrated into oneself, and come to reflect their own personality.
+                            </p>
+                            <button command="close" commandfor="picture1" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </div>
             <div>
                 <a>
                     <img src="./Images/APScholastic (1).webp" width="379px">
