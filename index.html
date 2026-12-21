@@ -17,10 +17,10 @@
             }
 
             .artworks{
-                text-align: center;
                 display: flex;
                 flex-wrap: wrap;
                 justify-content: center;
+                align-content: center;
             }
             button {
                 margin:15px;
@@ -74,13 +74,37 @@
                 .artworks > div > button > img{
                     width:95vw;
                 }
+                dialog> div > div > p, h2{
+                    padding: 14px;
+                }
+                div > div> img{
+                    width: 70vw;
+                }
+                dialog{
+                    text-align: center;
+                }
             }
             @media (min-width:800px){
                 #banner{
                     width: 100vw;
                 }
-                .artworks > div > button > img{
+                button > img{
                     height:40vh;
+                }
+                
+                dialog > div{
+                    display: grid; 
+                    grid-template-columns: auto 400px;
+                    justify-content: center;
+                }
+                dialog> div > div > p, h2{
+                    padding: 14px;
+                }
+                div > div> #Scol{
+                    width: 30vw;
+                }
+                div > div> #aps{
+                    width: 50vw;
                 }
             }
             
@@ -100,12 +124,12 @@
         <div class="artworks">
             <div>
                 <button command="show-modal" commandfor="picture1">
-                    <img src="./Images/Scholastic (1).webp"  id="Scol">
+                    <img src="./Images/Scholastic (1).webp" >
                 </button>
                 <dialog id="picture1">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/Scholastic (1).webp" style="width:30vw;" id="Scol">
+                            <img src="./Images/Scholastic (1).webp" id="Scol">
                         </div>
                         <div>
                             <h2>It's showing all over your face</h2>
@@ -127,9 +151,9 @@
                     <img src="./Images/FSSWR - lost.webp" id="pics">
                 </button>
                 <dialog id="fwssr">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/FSSWR - lost.webp" style="width:30vw;" id="pics">
+                            <img src="./Images/FSSWR - lost.webp" id="Scol">
                         </div>
                         <div>
                             <h2>Submission for FWSSR Art Contest</h2>
@@ -148,12 +172,12 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="apschol">
-                    <img src="./Images/APScholastic (1).webp"  id="aps">
+                    <img src="./Images/APScholastic (1).webp"  >
                 </button>
                 <dialog id="apschol">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/APScholastic (1).webp" style="width:50vw;" id="aps">
+                            <img src="./Images/APScholastic (1).webp" id="aps">
                         </div>
                         <div>
                             <h2>Hesitation</h2>
@@ -177,9 +201,9 @@
                     <img src="./Images/AP (3).webp" >
                 </button>
                 <dialog id="ap3">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/AP (3).webp" style="width:30vw;" >
+                            <img src="./Images/AP (3).webp" id="Scol">
                         </div>
                         <div>
                             <h2>Selected Work for AP Drawing Portfolio</h2>
@@ -200,9 +224,9 @@
                     <img src="./Images/6.webp" >
                 </button>
                 <dialog id="ap3s">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/6.webp" style="width:50vw;" >
+                            <img src="./Images/6.webp"  id="aps">
                         </div>
                         <div>
                             <h2>Selected Work for AP Drawing Portfolio</h2>
@@ -223,9 +247,9 @@
                     <img src="./Images/AP.webp">
                 </button>
                 <dialog id="ap">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/AP.webp" style="width:30vw;" >
+                            <img src="./Images/AP.webp" id="Scol">
                         </div>
                         <div>
                             <h2>Selected Work for AP Drawing Portfolio</h2>
@@ -244,9 +268,9 @@
                     <img src="./Images/AP (1).webp" >
                 </button>
                 <dialog id="ap1">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/AP (1).webp" style="width:50vw;" >
+                            <img src="./Images/AP (1).webp" id="aps">
                         </div>
                         <div>
                             <h2>AP Drawing Portfolio Artwork</h2>
@@ -265,9 +289,9 @@
                     <img src="./Images/AP (2).webp" >
                 </button>
                 <dialog id="ap2">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/AP (2).webp" style="width:50vw;" >
+                            <img src="./Images/AP (2).webp" id="aps">
                         </div>
                         <div>
                             <h2>Selected Work for AP Drawing Portfolio</h2>
@@ -282,34 +306,13 @@
                 </dialog>
             </div>
             <div>
-                <button command="show-modal" commandfor="apm">
-                    <img src="./Images/AP1-ezgif.com-optiwebp.webp">
-                </button>
-                <dialog id="apm">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
-                        <div>
-                            <img src="./Images/AP1-ezgif.com-optiwebp.webp" style="width:30vw;" >
-                        </div>
-                        <div>
-                            <h2>AP Drawing Portfolio Artwork</h2>
-                            <p>
-                                <b>Creation Date:</b> January 2026<br><br>
-                                <b>Materials: </b> Colored Pencil<br><br>
-                                <b>Dimensions: </b> 11 inches x 14 inches<br><br>
-                            </p>
-                            <button command="close" commandfor="apm" id="close">Go back</button>
-                        </div>       
-                    </div>                                                                                   
-                </dialog>
-            </div>
-            <div>
                 <button command="show-modal" commandfor="apz">
                     <img src="./Images/AP-compresso.webp" >
                 </button>
                 <dialog id="apz">
-                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                    <div> 
                         <div>
-                            <img src="./Images/AP-compresso.webp" style="width:30vw;" >
+                            <img src="./Images/AP-compresso.webp" id="aps">
                         </div>
                         <div>
                             <h2>AP Drawing Portfolio Artwork</h2>
@@ -325,6 +328,28 @@
                     </div>                                                                                   
                 </dialog>
             </div>
+            <div>
+                <button command="show-modal" commandfor="apm">
+                    <img src="./Images/AP1-ezgif.com-optiwebp.webp">
+                </button>
+                <dialog id="apm">
+                    <div> 
+                        <div>
+                            <img src="./Images/AP1-ezgif.com-optiwebp.webp" id="Scol">
+                        </div>
+                        <div>
+                            <h2>AP Drawing Portfolio Artwork</h2>
+                            <p>
+                                <b>Creation Date:</b> January 2026<br><br>
+                                <b>Materials: </b> Colored Pencil<br><br>
+                                <b>Dimensions: </b> 11 inches x 14 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="apm" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            
             
         </div>
         <div class="foot" style="display:grid; grid-template-columns: auto auto; padding:10px;">
@@ -336,12 +361,12 @@
             <div style="text-align: right;">
                 <form action="https://www.linkedin.com/in/yorika-ohashi-753399386/">
                     <button type="submit" style=" border-width: 0px; background-color:beige ;">
-                        <img src="./Images/InBug-Black.png" width="30px" style="margin: 0px;">
+                        <img src="./Images/InBug-Black.png" width="30px" style="margin: 0px; height:30px;">
                     </button>
                 </form>
                 <form action="https://www.instagram.com/yorika248/">
                     <button type="submit" style=" border-width: 0px; background-color: beige ;">
-                        <img src="./Images/Instagram_Glyph_Black.svg" width="30px" style="margin: 0px;">
+                        <img src="./Images/Instagram_Glyph_Black.svg" width="30px"  style="margin: 0px; height:30px;">
                     </button>
                 </form>
             </div>
