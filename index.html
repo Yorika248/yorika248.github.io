@@ -56,6 +56,15 @@
                 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
                 border-radius: 20px;
             }
+            #home{
+                font-size: 30px;
+                border-radius: 30px;
+                padding: 20px;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            .buttons{
+                text-align: center;
+            }
             
 
         </style>
@@ -63,6 +72,12 @@
     <body>
         <div id="banner" style="text-align: center;">
             <img src="./Images/banner.webp" style="width: 95vw;">
+        </div>
+        
+        <div class="buttons">
+            <form action="studies.html">
+                <button id="home">Studies</button>
+            </form>
         </div>
         <p>These are some artworks from my AP Drawing portfolio and other pieces I submitted for contests</p>
         <div class="artworks">
@@ -83,7 +98,7 @@
                                 <b>Dimensions: </b> 28 inches x 22 inches<br><br>
                                 <b>Notes: </b><br>
                                 Submitted to Scholastic Art and Writing Awards Drawing Category<br>(Regional Results at the end of January)<br><br>
-                                The concept of this artwork was to reflect how external influences become integrated into oneself, and come to reflect their own personality.
+                                The concept of this artwork was to reflect how external influences become integrated into oneself and reflect their personality.
                             </p>
                             <button command="close" commandfor="picture1" id="close">Go back</button>
                         </div>       
@@ -132,7 +147,7 @@
                                 <b>Notes: </b><br>
                                 Submitted to Scholastic Art and Writing Awards 2026 Painting Category<br>
                                 (Results come out end of January)<br><br>
-                                This piece was also submitted as part of my AP Drawing portfolio's Selected Works that scored a 5.<br><br>
+                                This piece was also submitted as part of my AP Drawing portfolio's Selected Works.<br><br>
                                 The concept of this piece was to reflect my personal worries toward advancing technologies, and overstimulating content.
                             </p>
                             <button command="close" commandfor="apschol" id="close">Go back</button>
@@ -156,7 +171,6 @@
                                 <b>Materials: </b> Oil on Canvas<br><br>
                                 <b>Dimensions: </b> 30 inches x 24 inches<br><br>
                                 <b>Notes: </b><br>
-                                This artwork was part of my AP Drawing portfolio's Selected Works that scored a 5.<br><br>
                                 This artwork illustrates the rediscovery of oneself through coexisting with technology.
                             </p>
                             <button command="close" commandfor="ap3" id="close">Go back</button>
@@ -180,7 +194,6 @@
                                 <b>Materials: </b> Graphite Pencil, Colored Pencils, Acrylic Paint Marker<br><br>
                                 <b>Dimensions: </b> 9 inches x 12 inches<br><br>
                                 <b>Notes: </b><br>
-                                This artwork was part of my AP Drawing portfolio's Selected Works that scored a 5.<br><br>
                                 Mixed Media Collage
                             </p>
                             <button command="close" commandfor="ap3s" id="close">Go back</button>
@@ -203,8 +216,6 @@
                                 <b>Creation Date:</b> January 24 2026 ~ February 10, 2026<br><br>
                                 <b>Materials: </b> Oil pastel on Suede Board<br><br>
                                 <b>Dimensions: </b> 19 inches x 12 inches<br><br>
-                                <b>Notes: </b><br>
-                                This artwork was part of my AP Drawing portfolio's Selected Works that scored a 5.<br><br>
                             </p>
                             <button command="close" commandfor="ap" id="close">Go back</button>
                         </div>       
@@ -226,8 +237,6 @@
                                 <b>Creation Date:</b> March 2026 ~ April 21, 2026<br><br>
                                 <b>Materials: </b> Acrylic Paint, Acrylic Paint Marker on Canvas<br><br>
                                 <b>Dimensions: </b> 8.5 inches x 11 inches<br><br>
-                                <b>Notes: </b><br>
-                                This artwork was part of my AP Drawing portfolio that scored a 5.<br><br>
                             </p>
                             <button command="close" commandfor="ap1" id="close">Go back</button>
                         </div>       
@@ -249,8 +258,6 @@
                                 <b>Creation Date:</b> December 2025<br><br>
                                 <b>Materials: </b> Colored Pencil<br><br>
                                 <b>Dimensions: </b> 10.5 inches x 14.5 inches<br><br>
-                                <b>Notes: </b><br>
-                                This artwork was part of my AP Drawing portfolio's selected works that scored a 5.<br><br>
                             </p>
                             <button command="close" commandfor="ap2" id="close">Go back</button>
                         </div>       
@@ -272,15 +279,51 @@
                                 <b>Creation Date:</b> January 2026<br><br>
                                 <b>Materials: </b> Colored Pencil<br><br>
                                 <b>Dimensions: </b> 11 inches x 14 inches<br><br>
-                                <b>Notes: </b><br>
-                                This artwork was part of my AP Drawing portfolio that scored a 5.<br><br>
                             </p>
                             <button command="close" commandfor="apm" id="close">Go back</button>
                         </div>       
                     </div>                                                                                   
                 </dialog>
             </div>
+            <div>
+                <button command="show-modal" commandfor="apz">
+                    <img src="./Images/AP-compresso.webp" height="300px">
+                </button>
+                <dialog id="apz">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/AP-compresso.webp" style="width:30vw;" >
+                        </div>
+                        <div>
+                            <h2>AP Drawing Portfolio Artwork</h2>
+                            <p>
+                                <b>Creation Date:</b> November 2025<br><br>
+                                <b>Materials: </b> paint marker, Alcohol Marker, Crayola marker, Colored Pencil, Micron Pens<br><br>
+                                <b>Dimensions: </b> 8.25 inches x 12 inches<br><br>
+                                <b>Notes: </b><br>
+                                Mixed Media Collage<br><br>
+                            </p>
+                            <button command="close" commandfor="apz" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            
         </div>
-
+        <div style="display:grid; grid-template-columns: auto auto;">
+            <div>
+                <p>
+                    © 2026 Yorika Ohashi<br>
+                </p>
+            </div>
+            <div>
+                <form action="https://www.linkedin.com/in/yorika-ohashi-753399386/">
+                    <button type="submit">
+                        <img src="./Images/InBug-Black.png" width="30px" >
+                    </button>
+                </form>
+            </div>
+        </div>
     </body>
+
 </html>

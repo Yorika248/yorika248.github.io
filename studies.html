@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Studies-Yorika's Art Portfolio</title>
+        
+        <style>
+            
+            body {
+                background-color: rgb(233, 209, 213);
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+            body > p{
+                background-color: beige;
+                padding: 10px;
+                text-align: center;
+            }
+
+            .artworks{
+                text-align: center;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            button {
+                margin:15px;
+                background-color: rgb(255, 255, 255);
+                border-width: 1px;
+                border-color: rgb(153, 153, 132);
+                border-style: solid;
+                box-shadow: none;
+                display: inline-block;
+                
+            }
+            button:hover{
+                transform: translateY(3px);
+                
+            }
+            
+            img{
+                margin: 10px;
+            }
+            div>div>div{
+                background-color: beige;
+                border: solid;
+                border-width: 1px;
+            }
+            dialog > div > div > p{
+                margin: auto;
+                padding: 10px;
+                text-align: left;
+                border-width: 1px;
+            }
+            #close{
+                padding: 10px;
+                font-size: 15px;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                border-radius: 20px;
+            }
+            #home{
+                font-size: 30px;
+                border-radius: 30px;
+                padding: 20px;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            .buttons{
+                text-align: center;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div id="banner" style="text-align: center;">
+            <img src="./Images/banner.webp" style="width: 95vw;">
+        </div>
+        
+        <div class="buttons">
+            <form action="index.html">
+                <button  id="home">Home</button>
+            </form>
+        </div>
+        <p>These are some artworks from my Studies</p>
+        <div class="artworks">
+            <div>
+                <button command="show-modal" commandfor="picture1">
+                    <img src="./Images/Study @ M (1)-compresso.webp" height="300px" id="Scol">
+                </button>
+                <dialog id="picture1">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Study @ M (1)-compresso.webp" style="width:50vw;" id="Scol">
+                        </div>
+                        <div>
+                            <h2>Deer(?) skull</h2>
+                            <p>
+                                <b>Creation Date:</b> September 2025<br><br>
+                                <b>Materials: </b>Graphite pencil<br><br>
+                                <b>Dimensions: </b> 16 inches x 20 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="picture1" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="fwssr">
+                    <img src="./Images/Study @ M (2)-compresso.webp" height="300px" id="pics">
+                </button>
+                <dialog id="fwssr">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Study @ M (2)-compresso.webp" style="width:30vw;" id="pics">
+                        </div>
+                        <div>
+                            <h2>Landscape</h2>
+                            <p>
+                                <b>Creation Date:</b> March 2025<br><br>
+                                <b>Materials: </b> Oil on Canvas<br><br>
+                                <b>Dimensions: </b> 24 inches x 18 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="fwssr" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="apschol">
+                    <img src="./Images/Study @ M (3)-compresso.webp" height="300px" id="aps">
+                </button>
+                <dialog id="apschol">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Study @ M (3)-compresso.webp" style="width:30vw;" id="aps">
+                        </div>
+                        <div>
+                            <h2>Still Life</h2>
+                            <p>
+                                <b>Creation Date:</b> September 2024 ~ October 2024<br><br>
+                                <b>Materials: </b> Oil on Canvas<br><br>
+                                <b>Dimensions: </b> 24 inches x 18 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="apschol" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap3">
+                    <img src="./Images/Study @ M (4)-compresso.webp" height="300px">
+                </button>
+                <dialog id="ap3">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Study @ M (4)-compresso.webp" style="width:50vw;" >
+                        </div>
+                        <div>
+                            <h2>Architecture</h2>
+                            <p>
+                                <b>Creation Date:</b> November 2024 ~ Decmber 2024<br><br>
+                                <b>Materials: </b> Oil on Canvas<br><br>
+                                <b>Dimensions: </b> 18 inches x 24 inches<br><br>
+                                
+                            <button command="close" commandfor="ap3" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap3s">
+                    <img src="./Images/Study @ M (5)-compresso.webp" height="300px">
+                </button>
+                <dialog id="ap3s">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Study @ M (5)-compresso.webp" style="width:50vw;" >
+                        </div>
+                        <div>
+                            <h2>Still Life</h2>
+                            <p>
+                                <b>Creation Date:</b> August 2025<br><br>
+                                <b>Materials: </b> Oil on Canvas<br><br>
+                                <b>Dimensions: </b> 18 inches x 24 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="ap3s" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap">
+                    <img src="./Images/Study @ M-compresso.webp" height="300px">
+                </button>
+                <dialog id="ap">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Study @ M-compresso.webp" style="width:30vw;" >
+                        </div>
+                        <div>
+                            <h2>Drawing</h2>
+                            <p>
+                                <b>Creation Date:</b> August 2025<br><br>
+                                <b>Materials: </b> Graphite Pencil<br><br>
+                                <b>Dimensions: </b> 18 inches x 24 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="ap" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap1">
+                    <img src="./Images/IMG_0258 (1).webp" height="300px">
+                </button>
+                <dialog id="ap1">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/IMG_0258 (1).webp" style="width:30vw;" >
+                        </div>
+                        <div>
+                            <h2>Still Life</h2>
+                            <p>
+                                <b>Creation Date:</b>  April 2024<br><br>
+                                <b>Materials: </b> Oil on Canvas<br><br>
+                                <b>Dimensions: </b> 24 inches x 18 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="ap1" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap2">
+                    <img src="./Images/Study @ M (1).webp" height="300px">
+                </button>
+                <dialog id="ap2">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/Study @ M (1).webp" style="width:50vw;" >
+                        </div>
+                        <div>
+                            <h2>Skull Study</h2>
+                            <p>
+                                <b>Creation Date:</b> March 27 ~ May 13<br><br>
+                                <b>Materials: </b> Grpahite Pencil<br><br>
+                                <b>Dimensions: </b> 18 inches x 24 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="ap2" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="apm">
+                    <img src="./Images/IMG_0259 (1) (1).webp" height="300px">
+                </button>
+                <dialog id="apm">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/IMG_0259 (1) (1).webp" style="width:30vw;" >
+                        </div>
+                        <div>
+                            <h2>Drawing</h2>
+                            <p>
+                                <b>Creation Date:</b> March 2026<br><br>
+                                <b>Materials: </b> Charcoal<br><br>
+                                <b>Dimensions: </b> 24 inches x 18 inches<br><br>
+                            </p>
+                            <button command="close" commandfor="apm" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            
+        </div>
+
+    </body>
+</html>
