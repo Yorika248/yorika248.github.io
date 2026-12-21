@@ -8,6 +8,7 @@
             body {
                 background-color: rgb(233, 209, 213);
                 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                margin:0px;
             }
             body > p{
                 background-color: beige;
@@ -70,12 +71,19 @@
                     object-fit: none;
                     object-position: center;
                 }
+                .artworks > div > button > img{
+                    width:95vw;
+                }
             }
             @media (min-width:800px){
                 #banner{
                     width: 100vw;
                 }
+                .artworks > div > button > img{
+                    height:40vh;
+                }
             }
+            
         </style>
     </head>
     <body>
@@ -92,7 +100,7 @@
         <div class="artworks">
             <div>
                 <button command="show-modal" commandfor="picture1">
-                    <img src="./Images/Scholastic (1).webp" style="height:40vh" id="Scol">
+                    <img src="./Images/Scholastic (1).webp"  id="Scol">
                 </button>
                 <dialog id="picture1">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -116,7 +124,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="fwssr">
-                    <img src="./Images/FSSWR - lost.webp" style="height:40vh" id="pics">
+                    <img src="./Images/FSSWR - lost.webp" id="pics">
                 </button>
                 <dialog id="fwssr">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -140,7 +148,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="apschol">
-                    <img src="./Images/APScholastic (1).webp" style="height:40vh" id="aps">
+                    <img src="./Images/APScholastic (1).webp"  id="aps">
                 </button>
                 <dialog id="apschol">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -166,7 +174,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="ap3">
-                    <img src="./Images/AP (3).webp" style="height:40vh">
+                    <img src="./Images/AP (3).webp" >
                 </button>
                 <dialog id="ap3">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -189,7 +197,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="ap3s">
-                    <img src="./Images/6.webp" style="height:40vh">
+                    <img src="./Images/6.webp" >
                 </button>
                 <dialog id="ap3s">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -212,7 +220,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="ap">
-                    <img src="./Images/AP.webp" style="height:40vh">
+                    <img src="./Images/AP.webp">
                 </button>
                 <dialog id="ap">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -233,7 +241,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="ap1">
-                    <img src="./Images/AP (1).webp" style="height:40vh">
+                    <img src="./Images/AP (1).webp" >
                 </button>
                 <dialog id="ap1">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -254,7 +262,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="ap2">
-                    <img src="./Images/AP (2).webp" style="height:40vh">
+                    <img src="./Images/AP (2).webp" >
                 </button>
                 <dialog id="ap2">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -275,7 +283,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="apm">
-                    <img src="./Images/AP1-ezgif.com-optiwebp.webp" style="height:40vh">
+                    <img src="./Images/AP1-ezgif.com-optiwebp.webp">
                 </button>
                 <dialog id="apm">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
@@ -296,7 +304,7 @@
             </div>
             <div>
                 <button command="show-modal" commandfor="apz">
-                    <img src="./Images/AP-compresso.webp" style="height:40vh">
+                    <img src="./Images/AP-compresso.webp" >
                 </button>
                 <dialog id="apz">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
