@@ -19,6 +19,7 @@
                 text-align: center;
                 display: flex;
                 flex-wrap: wrap;
+                justify-content: center;
             }
             button {
                 margin:15px;
@@ -63,22 +64,23 @@
         <div id="banner" style="text-align: center;">
             <img src="./Images/banner.png" style="width: 95vw;">
         </div>
-        <p>In this website, I will post progress of my artworks!</p>
+        <p>On this website, I will post progress of my artworks!</p>
         <div class="artworks">
             <div>
-                <button command="show-modal" commandfor="picture1" id="art">
-                    <img src="./Images/Scholastic (1).webp" width="200px" id="Scol">
+                <button command="show-modal" commandfor="picture1">
+                    <img src="./Images/Scholastic (1).webp" height="300px id="Scol">
                 </button>
                 <dialog id="picture1">
                     <div style="display: grid; grid-template-columns: auto 400px;"> 
                         <div>
-                            <img src="./Images/Scholastic (1).webp" width="400px" id="Scol">
+                            <img src="./Images/Scholastic (1).webp" style="width:30vw;" id="Scol">
                         </div>
                         <div>
                             <h2>It's showing all over your face</h2>
                             <p>
                                 <b>Creation Date:</b> November 28,2026 ~ December 02, 2026<br><br>
                                 <b>Materials: </b> Colored Pencil, Alcohol Marker, Acrylic Paint Marker<br><br>
+                                <b>Dimensions: </b> 28 inches x 22 inches<br><br>
                                 <b>Notes: </b><br>
                                 Submitted to Scholastic Art and Writing Awards Drawing Category<br>(Regional Results at the end of January)<br><br>
                                 The concept of this artwork was to reflect how external influences become integrated into oneself, and come to reflect their own personality.
@@ -86,11 +88,105 @@
                             <button command="close" commandfor="picture1" id="close">Go back</button>
                         </div>       
                     </div>                                                                                   
-                </div>
+                </dialog>
+            </div>
             <div>
-                <a>
-                    <img src="./Images/APScholastic (1).webp" width="379px">
-                </a>
+                <button command="show-modal" commandfor="fwssr">
+                    <img src="./Images/FSSWR - lost.jpg" height="300px" id="pics">
+                </button>
+                <dialog id="fwssr">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/FSSWR - lost.jpg" style="width:30vw;" id="pics">
+                        </div>
+                        <div>
+                            <h2>Submission for FWSSR Art Contest</h2>
+                            <p>
+                                <b>Creation Date:</b> July 19,2026 ~ September 23, 2026<br><br>
+                                <b>Materials: </b> Oil on Canvas<br><br>
+                                <b>Dimensions: </b> 24 inches x 18 inches<br><br>
+                                <b>Notes: </b><br>
+                                Submitted to Fort Worth Stock Show and Rodeo Art Contest, but did not win<br><br>
+                                This artwork was created by referencing a photo taken by me during one of Fort Worth's daily cattle drives.
+                            </p>
+                            <button command="close" commandfor="fwssr" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="apschol">
+                    <img src="./Images/APScholastic (1).webp" height="300px" id="aps">
+                </button>
+                <dialog id="apschol">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/APScholastic (1).webp" style="width:50vw;" id="aps">
+                        </div>
+                        <div>
+                            <h2>Hesitation</h2>
+                            <p>
+                                <b>Creation Date:</b> April 4 2026 ~ April 21, 2026<br><br>
+                                <b>Materials: </b> Acrylic Paint, Acrylic Paint Marker on Cardboard<br><br>
+                                <b>Dimensions: </b> 27 inches x 37 inches<br><br>
+                                <b>Notes: </b><br>
+                                Submitted to Scholastic Art and Writing Awards 2026 Painting Category<br>
+                                (Results come out end of January)<br><br>
+                                This piece was also submitted as part of my AP Drawing portfolio's Selected Works that scored a 5.<br><br>
+                                The concept of this piece was to reflect my personal worries toward advancing technologies, and overstimulating content.
+                            </p>
+                            <button command="close" commandfor="apschol" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap3">
+                    <img src="./Images/AP (3).webp" height="300px">
+                </button>
+                <dialog id="ap3">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/AP (3).webp" style="width:30vw;" >
+                        </div>
+                        <div>
+                            <h2>Selected Work for AP Art Portfolio</h2>
+                            <p>
+                                <b>Creation Date:</b> January 25 2026 ~ April 22, 2026<br><br>
+                                <b>Materials: </b> Oil on Canvas<br><br>
+                                <b>Dimensions: </b> 30 inches x 24 inches<br><br>
+                                <b>Notes: </b><br>
+                                This artwork was part of my AP Drawing portfolio's Selected Works that scored a 5.<br><br>
+                                This artwork illustrates the rediscovery of oneself through coexisting with technology.
+                            </p>
+                            <button command="close" commandfor="ap3" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap3s">
+                    <img src="./Images/AP (3).jpg" height="300px">
+                </button>
+                <dialog id="ap3s">
+                    <div style="display: grid; grid-template-columns: auto 400px;"> 
+                        <div>
+                            <img src="./Images/AP (3).jpg" style="width:50vw;" >
+                        </div>
+                        <div>
+                            <h2>Selected Work for AP Art Portfolio</h2>
+                            <p>
+                                <b>Creation Date:</b> February 19 2026 ~ April 2, 2026<br><br>
+                                <b>Materials: </b> Graphite Pencil, Colored Pencils, Acrylic Paint Marker<br><br>
+                                <b>Dimensions: </b> 9 inches x 12 inches<br><br>
+                                <b>Notes: </b><br>
+                                This artwork was part of my AP Drawing portfolio's Selected Works that scored a 5.<br><br>
+                                Mixed Media Collage
+                            </p>
+                            <button command="close" commandfor="ap3s" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
             </div>
         </div>
 
