@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Yorika's Art Portfolio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="./Images/yorika248.github.png" type="image/x-icon">
+        <style>
+            
+            body {
+                background-color: rgb(215,220,189);
+                font-family: Candara ;
+                color: rgb(34,60,79);
+                margin:0px;
+            }
+            body > p{
+                background-color: rgb(183,187,147);
+                padding: 10px;
+                text-align: center;
+            }
+
+            .artworks{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-content: center;
+            }
+            button {
+                margin:15px;
+                background-color: rgb(183,187,147);
+                border-width: 0px;
+                padding: 5px;
+                border-radius: 45px;
+                box-shadow: none;
+                display: inline-block;
+                
+                
+            }
+            dialog>div>div>img{
+                border-radius: 30px;
+            }
+            button:hover{
+                transform: translateY(3px);
+                
+            }
+            
+            div>div>div{
+                background-color: rgb(183,187,147);
+                border: solid;
+                border-width: 1px;
+            }
+            dialog > div > div > p{
+                margin: auto;
+                padding: 10px;
+                text-align: left;
+                border-width: 1px;
+                font-family: Candara ;
+                color: rgb(34,60,79);
+            }
+            dialog{
+                border-radius: 50px;
+                background-color: rgb(219,223,206);
+                border-color: rgb(34,60,79);
+            }
+            h2{
+                font-family: Candara ;
+                color: rgb(34,60,79);
+            }
+            #close{
+                padding: 10px;
+                font-size: 15px;
+                font-family: Candara ;
+                color: rgb(34,60,79);
+                border-radius: 20px;
+            }
+            #home{
+                font-size: 30px;
+                border-radius: 30px;
+                padding: 20px;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            .buttons{
+                display: grid;
+                grid-template-columns: auto auto;
+                justify-content: center;
+            }
+            .buttonz{
+                display: grid;
+                grid-template-columns: auto auto auto;
+                justify-content: center;
+            }
+            .foot{
+                background-color: rgb(183,187,147);
+            }
+            .artworks> div>button>img{
+                border-radius: 40px;
+                
+            }
+            @media (max-width:499px){
+                .artworks > div > button > img{
+                    width:95vw;
+                }
+                dialog> div > div > p, h2{
+                    padding: 14px;
+                }
+                div > div> img{
+                    width: 70vw;
+                }
+                dialog{
+                    text-align: center;
+                }
+            }
+            @media (min-width:500px){
+                button > img{
+                    height:40vh;
+                }
+                
+                dialog > div{
+                    display: grid; 
+                    grid-template-columns: auto 400px;
+                    justify-content: center;
+                }
+                dialog> div > div > p, h2{
+                    padding: 14px;
+                }
+                div > div> #Scol{
+                    width: 30vw;
+                }
+                div > div> #aps{
+                    width: 50vw;
+                }
+                #chibi{
+                    width:20vw;
+                }
+            }
+            
+        </style>
+    </head>
+    <body>
+        <div style="text-align: center;">
+            <img src="./Images/rt.webp" id="banner" style="width:200px;">
+        </div>
+        
+        <div class="buttons">
+            <form action="index.html">
+                <button id="home" style="background-color: rgb(215,220,189);">
+                    <img src="./Images/ome.png" style="width: auto; height: 80px;">
+                </button>
+            </form>
+            <form action="study.html">
+                <button id="home" style="background-color: rgb(215,220,189);">
+                    <img src="./Images/stu.png" style="width: auto; height: 80px;">
+                </button>
+            </form>
+        </div>
+        <p>These are some other artwork. These are mostly pieces I made in my freetime.</p>
+        <div class="buttonz">
+            <form action="others.html">
+                <button id="home" style="background-color: rgb(215,220,189);">
+                    <img src="./Images/art.png" style="width: auto; height: 60px;">
+                </button>
+            </form>
+            <form action="crochet.html">
+                <button id="home" style="background-color: rgb(215,220,189);">
+                    <img src="./Images/cro.png" style="width: auto; height: 60px;">
+                </button>
+            </form>
+            <form action="origami.html">
+                <button id="home" style="background-color: rgb(215,220,189);">
+                    <img src="./Images/orig.png" style="width: auto; height: 60px;">
+                </button>
+            </form>
+        </div>
+        <div class="artworks">
+            <div>
+                <button command="show-modal" commandfor="picture1">
+                    <img src="./Images/Study @ M (1) (1).webp" >
+                </button>
+                <dialog id="picture1">
+                    <div> 
+                        <div>
+                            <img src="./Images/Study @ M (1) (1).webp" id="Scol">
+                        </div>
+                        <div>
+                            <h2>Abstract</h2>
+                            <p>
+                                <b>Creation Date:</b> December 2025<br><br>
+                                <b>Materials: </b>Acrylic paint<br><br>
+                                <b>Dimensions: </b> 24 inches x 18 inches<br><br>
+                                <b>Notes: </b> Orcas are my favorite animal
+                            </p>
+                            <button command="close" commandfor="picture1" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="fwssr">
+                    <img src="./Images/AP flop (1).webp" id="pics">
+                </button>
+                <dialog id="fwssr">
+                    <div> 
+                        <div>
+                            <img src="./Images/AP flop (1).webp" id="Scol">
+                        </div>
+                        <div>
+                            <h2>AP Flop</h2>
+                            <p>
+                                <b>Creation Date:</b> November 2025<br><br>
+                                <b>Materials: </b> Watercolor, Acrylic Paint, Micron Pens, Metallic Pens on Matboard<br><br>
+                                <b>Dimensions: </b> 8.25 inches x 12 inches<br><br>
+                                <b>Notes: </b> Didn't use this one because the materials just didn't go well together...<br><br>
+                            </p>
+                            <button command="close" commandfor="fwssr" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="apschol">
+                    <img src="./Images/Gt assignment (1).webp"  >
+                </button>
+                <dialog id="apschol">
+                    <div> 
+                        <div>
+                            <img src="./Images/Gt assignment (1).webp" id="Scol">
+                        </div>
+                        <div>
+                            <h2>Wife of Bath</h2>
+                            <p>
+                                <b>Creation Date:</b> January 2026<br><br>
+                                <b>Materials: </b> Colored Pencil<br><br>
+                                <b>Dimensions: </b> Probably around 12 inches x 18 inches??<br><br>
+                                <b>Notes: </b> This was for a GT assignment, and it was supposed to say "Wife of Bath" so i had to fix it later lol<br><br>
+                                This artwork is still put up in the hallway of our school :D<br><br>
+                            </p>
+                            <button command="close" commandfor="apschol" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap3">
+                    <img src="./Images/Art-assignment (1).webp" >
+                </button>
+                <dialog id="ap3">
+                    <div> 
+                        <div>
+                            <img src="./Images/Art-assignment (1).webp" id="aps">
+                        </div>
+                        <div>
+                            <h2>AP flop (part 2)</h2>
+                            <p>
+                                <b>Creation Date:</b> August 2025<br><br>
+                                <b>Materials: </b> Colored Pencil, Acrylic Paint marker, Alcohol Marker, Micron pens<br><br>
+                                <b>Dimensions: </b> 8.5 inches x 11 inches<br><br>
+                                <b>Notes: </b> This monochromatic artwork holds a lot of memories because it was the first (and last) 100 I ever got in my AP drawing class for an artwork :')<br><br>
+                                This artwork was inspired off of one of the books I used to read when I was little, called "I SPY". <br><br>
+                                Also crabs are another one of my favorite animals.<br><br>
+                            </p>
+                            <button command="close" commandfor="ap3" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap3s">
+                    <img src="./Images/AP-flop.webp" >
+                </button>
+                <dialog id="ap3s">
+                    <div> 
+                        <div>
+                            <img src="./Images/AP-flop.webp"  id="aps">
+                        </div>
+                        <div>
+                            <h2>AP flop (part 2)</h2>
+                            <p>
+                                <b>Creation Date:</b> October 2025<br><br>
+                                <b>Materials: </b> Colored Pencil, Acrylic Paint marker, Alcohol Marker, Micron pens<br><br>
+                                <b>Dimensions: </b> 8.5 inches x 11 inches<br><br>
+                                <b>Notes: </b> This artwork was one of the first ones I made for my AP Drawing portfolio, so my SI question was still weak, and I didn't really know what to center my artwork around.<br><br>
+                                I drew the cat in the photo referencing a photo of my own cat. It took a while to get a good photo because she kept moving around, so I still have like 40 consecutive pictures of my cat from random angles on my phone.<br><br>
+                            <button command="close" commandfor="ap3s" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap">
+                    <img src="./Images/Storyboard.webp">
+                </button>
+                <dialog id="ap">
+                    <div> 
+                        <div>
+                            <img src="./Images/Storyboard.webp" id="aps">
+                        </div>
+                        <div>
+                            <h2>Story Board</h2>
+                            <p>
+                                <b>Creation Date:</b> April 2026<br><br>
+                                <b>Materials: </b> Colored Pencil, Micron Pens<br><br>
+                                <b>Dimensions: </b> 8.5 inches x 11 inches<br><br>
+                                <b>Notes: </b> This artwork was also for my AP Drawing class. The main character's design in this artwork was inspired by the toy soldier from One Piece (my favorite anime btw)<br><br>
+                            </p>
+                            <button command="close" commandfor="ap" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap1">
+                    <img src="./Images/父誕プレ.webp" >
+                </button>
+                <dialog id="ap1">
+                    <div> 
+                        <div>
+                            <img src="./Images/父誕プレ.webp" id="Scol">
+                        </div>
+                        <div>
+                            <h2>Shiny metagross</h2>
+                            <p>
+                                <b>Creation Date:</b> August 2026<br><br>
+                                <b>Materials: </b> Acrylic Paint, Acrylic Paint Marker on Canvas<br><br>
+                                <b>Dimensions: </b> 24 inches x 18 inches<br><br>
+                                <b>Notes: </b> This was supposed to be my dad's Christmas gift but unfortunately it took a lot longer than expected and I had to give it to him as an 8-month-late Christmas gift ;-;<br><br>
+                            </p>
+                            <button command="close" commandfor="ap1" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            <div>
+                <button command="show-modal" commandfor="ap2">
+                    <img src="./Images/Art assignment (1).webp" >
+                </button>
+                <dialog id="ap2">
+                    <div> 
+                        <div>
+                            <img src="./Images/Art assignment (1).webp" id="aps">
+                        </div>
+                        <div>
+                            <h2>Hanyu Yuzuru</h2>
+                            <p>
+                                <b>Creation Date:</b> August 2025<br><br>
+                                <b>Materials: </b> Colored Pencil, Alcohol Marker, Micron Pens<br><br>
+                                <b>Dimensions: </b> 8.5 inches x 11 inches<br><br>
+                                <b>Notes: </b> Hanyu Yuzuru is my favorite athelete of all time. I started learning figure skating because I was so inspired by him, but quit after realizing that even a single axel requires quite the skill.
+                            </p>
+                            <button command="close" commandfor="ap2" id="close">Go back</button>
+                        </div>       
+                    </div>                                                                                   
+                </dialog>
+            </div>
+            
+            
+        </div>
+        <div class="foot" style="display:grid; grid-template-columns: auto auto; padding:10px;">
+            <div>
+                <p>
+                    <br><br><br><br><br>© 2026 Yorika Ohashi<br>
+                </p>
+            </div>
+            <div style="text-align: right;">
+                <form action="https://www.linkedin.com/in/yorika-ohashi-753399386/">
+                    <button type="submit" style=" border-width: 0px; background-color:rgb(183,187,147) ;">
+                        <img src="./Images/InBug-Black.png" width="30px" style="margin: 0px; height:30px;">
+                    </button>
+                </form>
+                <form action="https://www.instagram.com/yorika248/">
+                    <button type="submit" style=" border-width: 0px; background-color: rgb(183,187,147);">
+                        <img src="./Images/Instagram_Glyph_Black.svg" width="30px"  style="margin: 0px; height:30px;">
+                    </button>
+                </form>
+            </div>
+        </div>
+    </body>
+
+</html>
